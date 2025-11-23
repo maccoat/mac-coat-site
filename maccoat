@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MAC Coat — Revestimentos em Poliureia</title>
+  <meta name="description" content="MAC Coat — Revestimentos em poliureia para projetos automotivos, civis, náuticos e especiais. Atendimento móvel, aplicação técnica e suporte para transformadoras e órgãos. Desde 2015.">
+  <style>
+    :root{--accent:#0b6b5a;--muted:#6b7280;--bg:#f7f7f9;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Arial;line-height:1.5;margin:0;background:var(--bg);color:#0b1220}
+    .container{max-width:1100px;margin:32px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:16px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#0b6b5a,#0f9d7a);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:16px;text-decoration:none;color:var(--muted)}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:12px}
+    .btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    .stats{display:flex;gap:12px;margin-top:16px}
+    .stat{background:#f1fbf8;padding:10px;border-radius:8px;color:var(--accent);font-weight:700}
+    section{margin-top:28px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    ul{padding-left:18px}
+    .clients{display:flex;flex-wrap:wrap;gap:12px}
+    .client{background:#fff;padding:10px 12px;border-radius:8px;box-shadow:0 4px 10px rgba(2,6,23,0.03)}
+    .services li{margin-bottom:8px}
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .portfolio .item{height:120px;border-radius:8px;background:linear-gradient(180deg,#e6eef6,#f7fafc);display:flex;align-items:center;justify-content:center;color:#334155;font-weight:600}
+    footer{margin-top:36px;text-align:center;color:var(--muted);font-size:14px;padding:16px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr} .grid-3{grid-template-columns:1fr} .portfolio{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">MAC</div>
+        <div>
+          <div style="font-weight:700">MAC Coat</div>
+          <div style="font-size:13px;color:var(--muted)">Revestimentos em Poliureia — Paolo & Bruna Contrera</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#sobre">Quem somos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="card">
+            <h1>Revestimentos de poliureia para projetos automotivos, civis e especiais</h1>
+            <p class="lead">Desde 2015 aplicando poliureia pura e híbrida com qualidade industrial. Atendimento móvel completo no estado de São Paulo e atendimento nacional conforme necessidade do cliente.</p>
+            <div class="stats">
+              <div class="stat">Desde 2015</div>
+              <div class="stat">Atendimento móvel</div>
+              <div class="stat">Suporte técnico</div>
+            </div>
+            <p style="margin-top:16px"><a class="btn" href="#contato">Peça um orçamento</a></p>
+          </div>
+
+          <section id="sobre">
+            <div class="card" style="margin-top:18px">
+              <h2>Quem somos</h2>
+              <p style="color:var(--muted)">Somos Paolo e Bruna Contrera — especialistas em sistemas de revestimento de alta resistência. Atuamos com aplicação in loco, preparação de superfícies e entrega técnica completa para transformadoras, frotistas, órgãos públicos e clientes particulares.</p>
+            </div>
+          </section>
+
+          <section id="servicos">
+            <div class="card services" style="margin-top:18px">
+              <h2>Nossos serviços</h2>
+              <div class="grid-3" style="margin-top:12px">
+                <div>
+                  <h3>Automotivo</h3>
+                  <ul>
+                    <li>Caçambas de camionetes</li>
+                    <li>Viaturas policiais (celas)</li>
+                    <li>Bombeiros (compartimentos, armários)</li>
+                    <li>Ambulâncias (piso interno)</li>
+                    <li>Peças de alto impacto (parachoques, estribos)</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Civil & Industrial</h3>
+                  <ul>
+                    <li>Impermeabilização de lajes e pisos</li>
+                    <li>Revestimento de áreas sujeitas a abrasão</li>
+                    <li>Soluções para instalações industriais</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Náutica & Aeronáutica</h3>
+                  <ul>
+                    <li>Pisos antiderrapantes</li>
+                    <li>Proteção contra corrosão</li>
+                    <li>Revestimentos internos e especiais</li>
+                  </ul>
+                </div>
+              </div>
+              <p style="margin-top:12px;color:var(--muted)">Aplicamos poliureia pura ou híbrida conforme a necessidade do cliente ou exigência de edital. Incluímos preparação, aplicação e acabamento técnico no escopo do projeto.</p>
+            </div>
+          </section>
+
+          <section id="tecnico">
+            <div class="card" style="margin-top:18px">
+              <h2>Diferenciais técnicos</h2>
+              <ul>
+                <li>Aplicação móvel com maquinário próprio</li>
+                <li>Equipe especializada (Paolo e Bruna no projeto)</li>
+                <li>Garantia, qualidade e rastreabilidade de materiais</li>
+                <li>Suporte para engenharia, produção e vendas</li>
+                <li>Experiência com licitações e especificações técnicas</li>
+              </ul>
+            </div>
+          </section>
+
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3>Contato rápido</h3>
+            <p style="color:var(--muted)">Instagram: <a href="https://instagram.com/mac.coat" target="_blank">@mac.coat</a></p>
+            <p style="color:var(--muted)">Envie mensagem para orçamento e agendamento.</p>
+            <div style="margin-top:12px">
+              <a class="btn" href="#contato">Solicitar Orçamento</a>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h4>Áreas atendidas</h4>
+            <p style="color:var(--muted)">Atendimento sem custo de translado em todo o estado de São Paulo. Atendemos outras regiões do Brasil conforme necessidade.</p>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h4>Clientes e parcerias</h4>
+            <div class="clients" style="margin-top:8px">
+              <div class="client">Flash Engenharia (Salto)</div>
+              <div class="client">Engesig (Mogi)</div>
+              <div class="client">BelaBru (Itu)</div>
+              <div class="client">Alternativa (Ferraz)</div>
+              <div class="client">Revolution (Sorocaba/Tatuí)</div>
+              <div class="client">Super Nova (Cerquilho)</div>
+              <div class="client">Grancasa (Campinas)</div>
+              <div class="client">Raytec (Boituva/Bahia)</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="portfolio" style="margin-top:20px">
+        <div class="card">
+          <h2>Portfólio rápido</h2>
+          <p style="color:var(--muted)">Exemplos de aplicações — clique nas imagens (substitua pelas fotos reais do projeto).</p>
+          <div class="portfolio" style="margin-top:12px">
+            <div class="item">Caçamba — Antes / Depois</div>
+            <div class="item">Viatura — Compartimento</div>
+            <div class="item">Bombeiro — Armários</div>
+            <div class="item">Ambulância — Piso</div>
+            <div class="item">Parachoques — Alto Impacto</div>
+            <div class="item">Lajes — Impermeabilização</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="clientes" style="margin-top:20px">
+        <div class="card">
+          <h2>Clientes e casos de uso</h2>
+          <p style="color:var(--muted)">Atendemos desde particulares até grandes transformadoras e órgãos que exigem especificações técnicas em edital. Nossa experiência garante conformidade e suporte técnico em todas as etapas.</p>
+        </div>
+      </section>
+
+      <section id="contato" style="margin-top:20px">
+        <div class="card">
+          <h2>Fale conosco</h2>
+          <p style="color:var(--muted)">Quer orçamento ou demonstração técnica? Preencha o formulário ou entre em contato direto pelo Instagram.</p>
+          <form style="display:grid;gap:10px;margin-top:12px">
+            <input placeholder="Nome" style="padding:10px;border-radius:8px;border:1px solid #e6edf2">
+            <input placeholder="Empresa (opcional)" style="padding:10px;border-radius:8px;border:1px solid #e6edf2">
+            <input placeholder="E-mail ou WhatsApp" style="padding:10px;border-radius:8px;border:1px solid #e6edf2">
+            <textarea placeholder="Mensagem / Descrição do projeto" rows="4" style="padding:10px;border-radius:8px;border:1px solid #e6edf2"></textarea>
+            <div style="display:flex;gap:8px">
+              <button type="button" class="btn">Enviar mensagem</button>
+              <a href="https://instagram.com/mac.coat" target="_blank" style="align-self:center;text-decoration:none;color:var(--muted);font-weight:600">Ver Instagram</a>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© MAC Coat — Revestimentos em Poliureia • Razão social: Bruna Antunes Aguilera • CNPJ: 23.815.183/0001-07</div>
+      <div style="margin-top:6px;color:var(--muted)">Atuação desde 2015 — Atendimento móvel em todo o estado de São Paulo</div>
+    </footer>
+  </div>
+</body>
+</html>
